@@ -1,5 +1,16 @@
 # Changelog
 
+## [0.2.0](https://github.com/Helms-AI/mcp-kit/compare/v0.1.1...v0.2.0) (2026-12-12)
+
+
+### ⚠ BREAKING CHANGES
+
+* publish MCP Kit from Helms AI under @helms-ai/mcp-kit ([#2](https://github.com/Helms-AI/mcp-kit/issues/2))
+
+### Features
+
+* publish MCP Kit from Helms AI under @helms-ai/mcp-kit ([#2](https://github.com/Helms-AI/mcp-kit/issues/2)) ([8ccc3cb](https://github.com/Helms-AI/mcp-kit/commit/8ccc3cb422c16a657f9a7c0f10491e20ab875d59))
+
 ## 0.1.0
 
 The first release of `@ryanhelms/mcp-kit`, a TypeScript kit for building MCP
