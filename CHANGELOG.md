@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.0](https://github.com/Helms-AI/mcp-kit/compare/v0.2.0...v0.3.0) (2026-12-14)
+
+
+### Features
+
+* add OperationSpec v1 schema and 4-repo polyglot framework docs ([#4](https://github.com/Helms-AI/mcp-kit/issues/4)) ([03d0449](https://github.com/Helms-AI/mcp-kit/commit/03d0449c2b5cf618a85409db97bb759d4aa8f8f3))
+
 ## [0.2.0](https://github.com/Helms-AI/mcp-kit/compare/v0.1.1...v0.2.0) (2026-12-12)
 
 
