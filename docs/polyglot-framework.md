@@ -2,9 +2,11 @@
 
 **MCP Kit** is a 4-repository polyglot framework for building strictly typed, dual-surface (**MCP + CLI**) servers that share a single in-process domain API—eliminating the `MCP -> CLI -> API` subprocess anti-pattern across TypeScript, Go, and Python.
 
+- **Live Documentation Portal:** [mcp-kit.helms.ai](https://mcp-kit.helms.ai/) ([Docs Browser](https://mcp-kit.helms.ai/docs))
+
 ## The 4-Repository Family
 
-All four repositories are grouped under one umbrella site and documentation hub (`Helms-AI/mcp-kit`) using the `helms-group-schema-polyglot-runtime` topic protocol:
+All four repositories are documented together on [mcp-kit.helms.ai](https://mcp-kit.helms.ai/) and grouped under `Helms-AI/mcp-kit` using the `helms-group-schema-polyglot-runtime` topic protocol:
 
 | Repository                                                          | Role                                                                                | Package / Module                 | Runtime Stack                                                        |
 | :------------------------------------------------------------------ | :---------------------------------------------------------------------------------- | :------------------------------- | :------------------------------------------------------------------- |

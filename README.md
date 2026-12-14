@@ -2,9 +2,11 @@
 
 **MCP Kit** is the Helms AI polyglot framework for building **MCP + CLI (`MCP / CLI -> API`)** servers and MCP Apps views across **TypeScript, Go, and Python**, backed by [`harness-spi`](https://github.com/Helms-AI/harness-spi) polyglot codegen and conformance TCK.
 
+- **Unified Website & OKF 0.2 Docs:** [mcp-kit.helms.ai](https://mcp-kit.helms.ai/) ([Documentation Browser](https://mcp-kit.helms.ai/docs))
+
 ## Polyglot Framework Repositories (4-Repo Family)
 
-This repository (`Helms-AI/mcp-kit`) is the canonical umbrella, specification hub, and documentation site for all four MCP Kit repositories:
+This repository (`Helms-AI/mcp-kit`) is the canonical umbrella, specification hub, and documentation portal (`https://mcp-kit.helms.ai/`) for all four MCP Kit repositories:
 
 - **[`Helms-AI/mcp-kit`](https://github.com/Helms-AI/mcp-kit)** — Umbrella docs, canonical [`OperationSpec v1` schema](schemas/mcp-operation-spec.v1.json), and backward-compatible `@helms-ai/mcp-kit` TypeScript exports.
 - **[`Helms-AI/mcp-kit-ts`](https://github.com/Helms-AI/mcp-kit-ts)** (`@helms-ai/mcp-kit-ts`) — Strict TypeScript runtime (`./commands` dual CLI+MCP registry, official MCP SDK, Streamable HTTP, auth, `VendorClient`, compaction, and testing).

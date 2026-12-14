@@ -1,0 +1,8 @@
+{
+  "title": "MCP Kit",
+  "category": "Developer Tools",
+  "summary": "Unified 4-repo polyglot framework for building strictly typed dual-surface MCP + CLI servers across TypeScript, Go, and Python.",
+  "overview": "Umbrella specification, backward-compatible TypeScript facade (@helms-ai/mcp-kit), and unified documentation portal (https://mcp-kit.helms.ai/) covering Helms-AI/mcp-kit, @helms-ai/mcp-kit-ts, github.com/Helms-AI/mcp-kit-go, helms-mcp-kit, OperationSpec v1, harness-spi polyglot codegen, and the mcp-server-runtime@1 conformance TCK.",
+  "portalUrl": "https://mcp-kit.helms.ai/",
+  "docsUrl": "https://mcp-kit.helms.ai/docs"
+}
